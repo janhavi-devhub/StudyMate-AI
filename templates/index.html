@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+
+StudyMate AI
+
+</title>
+
+<link
+rel="stylesheet"
+href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="main">
+
+<div class="top">
+
+<h1>
+
+📚 StudyMate AI
+
+</h1>
+
+
+<button
+id="themeBtn"
+onclick="toggleTheme()">
+
+🌙
+
+</button>
+
+</div>
+
+
+<p>
+
+Upload notes and generate AI study material
+
+</p>
+
+
+<label class="upload">
+
+📄 Choose PDF
+
+<input
+type="file"
+id="pdf">
+
+</label>
+
+
+<div class="buttons">
+
+<button
+onclick="run('summary')">
+
+📝 Notes
+
+</button>
+
+
+<button
+onclick="run('quiz')">
+
+🧠 Quiz
+
+</button>
+
+
+<button
+onclick="run('flash')">
+
+🃏 Flashcards
+
+</button>
+
+</div>
+
+
+<div id="output">
+
+Upload PDF and choose action
+
+</div>
+
+</div>
+
+<script
+src="/static/script.js">
+
+</script>
+
+</body>
+
+</html>
